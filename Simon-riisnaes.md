@@ -1,3 +1,5 @@
+# Computational design
+
 Simon Riisnæs Dagfinrud is een ontwerper uit Noorwegen die in Amsterdam woont en werkt aan het ontwerpen van dingen met computers, zoals kunst en logo's. Hij werkt als freelancer en is nu fulltime bezig bij Noko, een bedrijf dat ontwerpen maakt met aandacht voor taal en cultuur.
 
 In zijn presentatie liet Simon op een leuke manier zijn werk zien. Hij begon met het laten zien van het logo van Noko, dat steeds over het scherm bewoog en er cool uitzag. Hij legde uit wat 'computational design' is, dat is eigenlijk gewoon creatief denken met de hulp van een computer. Hij vertelde ook hoe je goede posters kunt maken, met aantrekkelijke teksten en dat iedereen het kan leren, je hoeft er niet speciaal voor opgeleid te zijn. Hij moedigde ook aan om creatief te zijn en je eigen ideeën te gebruiken om posters interessanter te maken.
